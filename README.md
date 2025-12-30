@@ -15,10 +15,12 @@ A simple C++ utility to convert Unix timestamps (seconds since 01 Jan 1970, 00:0
 3. Output will show the Unix time in both UTC and local formats.
 
 ## Example Output
+```
 UnixTime UTC:    1767127988
 UnixTime Local:  1767109988
 Converted UTC:   12/30/2025 20:53:08
 Converted Local: 12/30/2025 15:53:08
+```
 
 ## License
 
